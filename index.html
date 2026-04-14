@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Markup</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+    <script>
+      $(document).ready(function(){
+        $(".slider").bxSlider();
+      });
+    </script>
+</head>
+<body>
+
+<div id="wrapper">
+
+    <div id="header">
+        <img src="https://static.wikia.nocookie.net/powerrangers/images/e/e1/1200px-Cartoon_Network_1992_logo.svg.png/revision/latest/scale-to-width-down/1200?cb=20200402124715.png" alt="logo" />
+
+        <ul id="menu-utama">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Price</a></li>
+            <li><a href="#">Testimonial</a></li>
+        </ul>
+
+        <form>
+            <input type="text" name="search" />
+        </form>
+    </div><!-- Penutup div header -->
+
+    <div class="slider">
+      <div> <img src="https://academy.pittmanseafoods.com/wp-content/uploads/2020/06/Sushi-Pittman.jpg" alt="Slide 1"/></div>
+      <div> <img src="https://iso.500px.com/wp-content/uploads/2020/02/Sushi-and-sashimi-variety-on-rustic-background-By-Alena-Haurylik-2-1500x1000.jpeg" alt="Slide 2"/></div>
+    </div>
+
+    <div id="daftar-artikel">
+
+        <div class="artikel">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-m/1280/27/aa/9d/0b/uni-sushi-landscape.jpg" alt="Gambar Artikel" />
+            <h1>Uni Sushi</h1>
+            <b>Made in Japan</b> <b>IDR 158.000</b>
+            <p>Experience the ocean in every bite. Our Uni Sushi features fresh, creamy sea urchin roe delicately placed over hand-pressed vinegared rice. With its signature melt-in-your-mouth texture and rich, briny sweetness, uni is a true delicacy beloved by sushi connoisseurs worldwide. A must-try for those who appreciate the finest flavors the sea has to offer.</p>
+            <a href="#">Buy Here</a>
+        </div>
+
+        <div class="artikel">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBsGOt4n-qAdv-zauPl0SlIVLCBEys2fJ79Q&s.jpg" alt="Gambar Artikel" />
+            <h1>Sushi Roll Crispy</h1>
+            <b>Made in Japan</b> <b>IDR 67.000</b>
+            <p>The perfect fusion of textures! Our Crispy Roll Sushi combines fresh fillings — tender fish, creamy avocado, and crisp veggies — wrapped in perfectly seasoned rice and nori, then finished with a satisfying golden crunch. Every bite delivers a contrast of crispy outside and soft, flavorful inside that will keep you coming back for more.</p>
+            <a href="#">Buy Here</a>
+        </div>
+
+        <div class="artikel">
+            <img src="https://i-gen.co.id/wp-content/uploads/2020/04/Kimbap-1.jpg" alt="Gambar Artikel" />
+            <h1>Kimbab</h1>
+            <b>Made in Korea</b> <b>IDR 46.700</b>
+            <p>A beloved Korean classic that's as beautiful as it is delicious. Our Kimbab features fluffy seasoned rice, colorful vegetables, savory egg, and tender fillings all rolled in fragrant roasted seaweed. Perfectly bite-sized and satisfying, it's a wholesome meal enjoyed by all ages — great for lunch, snacking, or sharing with friends and family.</p>
+            <a href="#">Buy Here</a>
+        </div>
+
+    </div><!-- Penutup div daftar-artikel -->
+
+    <div id="sidebar">
+        <h2>Who we are?</h2>
+        <p>
+            Welcome to Syusyhihi — where Korean soul food meets Japanese sushi craftsmanship! We're a passionate homegrown food brand dedicated to bringing you the most authentic and crave-worthy Asian flavors, freshly made with love. Whether you're a sushi fanatic or a K-food lover, we've got something delicious waiting for you.
+        </p>
+
+        <h2>Artikel berdasarkan kategori</h2>
+        <ul>
+            <li><a href="#">Sushi</a></li>
+            <li><a href="#">Ramen</a></li>
+            <li><a href="#">Kimbab</a></li>
+        </ul>
+    </div><!-- Penutup div sidebar -->
+
+    <div id="footer">
+        <p>syusyhihi copyright 2012 by tsutsi, Azalia</p>
+    </div>
+
+</div><!-- Penutup div wrapper -->
+
+</body>
+</html>
